@@ -10,6 +10,7 @@ Projects:
 Bring Subscrape into a state where it is easy for devs to start using it.
 
 - Documentation
+  - Usage guide
   - Clean and comprehensive Architecture description
   - Code classes, properties and methods documented
   - GitHub pages or ReadTheDocs

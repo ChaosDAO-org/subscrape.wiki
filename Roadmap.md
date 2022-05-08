@@ -2,8 +2,8 @@ Projects:
 1. Make Subscrape onboarding-friendly
 2. Basic balance changes
 3. Generic interfaces to plug in scrapers & transformers
-4. XCM transfers
-5. Support multiple currencies per chain
+4. Support multiple currencies per chain
+5. XCM transfers
 6. Abstract DeFi scrapers / transformers + specific implementation for Karura, Zenlink/Bifrost & Mangata
 
 # 1. Make Subscrape onboarding-friendly
@@ -37,10 +37,10 @@ Allow integrators to implement their own scrapers & transformers against generic
 - Specify configuration accordingly
 - Documentation highlights use case of plugins and shows how to implement one
 
-# 4. XCM transfers
-Follow token transfers across chains
+# 4. Support multiple currencies per chain
 
-# 5. Support multiple currencies per chain
+# 5. XCM transfers
+Follow token transfers across chains
 
 # 6. Abstract scrapers / transformers for basic DeFi primitives + specific implementation for Karura, Zenlink/Bifrost & Mangata
 

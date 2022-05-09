@@ -27,8 +27,8 @@ Allow users to extract the most common changes to individual account balances an
 - Transfers in, out and between a defined list of accounts
 - Staking & rewards
 - Crowdloan participation
-- Airdrops/Paradrops
-- Treasury tips
+- Paradrops
+- Treasury tips, bounty claims & proposal claims
 
 # 3. Generic interfaces to plug in scrapers & transformers
 Allow integrators to implement their own scrapers & transformers against generic interfaces and plug them into Subscrape during runtime
